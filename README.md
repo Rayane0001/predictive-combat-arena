@@ -46,7 +46,7 @@ Upload your CSV dataset and watch machine learning algorithms battle Pokemon-sty
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/predictive-combat-arena.git
+git clone https://github.com/Rayane0001/predictive-combat-arena.git
 cd predictive-combat-arena
 
 # Install dependencies
