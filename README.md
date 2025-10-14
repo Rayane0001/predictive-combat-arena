@@ -2,9 +2,9 @@
 
 **The world's first browser-based ML combat system where algorithms battle using real performance metrics.**
 
-![Pokemon meets Machine Learning](https://img.shields.io/badge/Pokemon-meets-ML-brightgreen)
-![Built with SvelteKit](https://img.shields.io/badge/Built%20with-SvelteKit-orange)
-![Powered by scikit-learn](https://img.shields.io/badge/Powered%20by-scikit--learn-blue)
+[![SvelteKit](https://img.shields.io/badge/SvelteKit-2.22.0-FF3E00?logo=svelte&logoColor=white)](https://kit.svelte.dev/)
+[![Pyodide](https://img.shields.io/badge/Pyodide-0.28.0-3776AB?logo=python&logoColor=white)](https://pyodide.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 <div align="center">
   <img src="static/project/main-page.png" alt="Main Page - Algorithm Selection" width="800"/>
@@ -106,12 +106,34 @@ Experience authentic Pokemon combat with real ML performance determining the out
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** SvelteKit + TypeScript
-- **ML Engine:** Pyodide + scikit-learn
-- **Visualizations:** D3.js + Custom CSS animations
-- **AI Analysis:** Google Gemini API
-- **Data Processing:** Papa Parse
-- **Styling:** Tailwind CSS + Custom Pokemon-style CSS
+### Frontend Framework
+- **SvelteKit** `^2.22.0` - Modern web framework with SSR
+- **Svelte** `^5.0.0` - Reactive component framework
+- **TypeScript** `^5.0.0` - Type-safe JavaScript
+- **Vite** `^7.0.4` - Lightning-fast build tool
+
+### Machine Learning
+- **Pyodide** `^0.28.0` - Python runtime in WebAssembly
+- **scikit-learn** (via Pyodide) - ML algorithms and training
+
+### Data & Visualization
+- **D3.js** `^7.9.0` - Dynamic data visualizations
+- **Papa Parse** `^5.5.3` - CSV parsing and processing
+
+### Styling & UI
+- **Tailwind CSS** `^4.0.0` - Utility-first CSS framework
+- **@tailwindcss/typography** `^0.5.16` - Typography plugin
+- **Lucide Svelte** `^0.525.0` - Icon library
+- **Custom CSS Animations** - Pokemon-style battle effects
+
+### AI Integration
+- **Google Gemini API** - Dataset analysis and insights
+
+### Development Tools
+- **ESLint** `^9.18.0` - Code linting
+- **Prettier** `^3.4.2` - Code formatting
+- **Vitest** `^3.2.3` - Unit testing
+- **Playwright** `^1.53.0` - E2E testing
 
 ---
 
@@ -154,7 +176,7 @@ Built for **Data Hackfest 2025** - 48 hours of intensive development combining e
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
+We welcome contributions!
 
 ### Development Setup
 ```bash
@@ -175,7 +197,7 @@ npm run test
 
 ## 🙏 Acknowledgments
 
-- **Pokemon Company** - For the inspiration and nostalgic aesthetics
+- **Pokemon** - For the inspiration and nostalgic aesthetics
 - **scikit-learn** - For making ML accessible and powerful
 - **Pyodide** - For bringing Python ML to the browser
 - **SvelteKit** - For the amazing developer experience
@@ -185,7 +207,7 @@ npm run test
 
 ## 🔗 Links
 
-- **Video Demo:** [YouTube Demo](https://youtube.com/your-demo-video) Will be added in a few hours
+- **Video Demo:** [YouTube Demo](https://youtube.com/your-demo-video)
 
 ---
 
