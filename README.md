@@ -207,7 +207,7 @@ npm run test
 
 ## 🔗 Links
 
-- **Video Demo:** [YouTube Demo](https://youtube.com/your-demo-video)
+- **Video Demo:** [YouTube Demo](https://youtu.be/2YxxhkyarUE)
 
 ---
 
